@@ -1,0 +1,153 @@
+{
+  "EventName": "Fortnite Performance Evaluation",
+  "eventId": "epicgames_S43_PerformanceEvaluationTriosAll_ASIA",
+  "displayDataId": "s43_perfeval_all",
+  "square_poster_image": "https://cdn2.unrealengine.com/fnce-33-30-tileview-performance-cup-01-800x800-800x800-3e3bf91766c6.jpg",
+  "tournament_view_background_image": "https://cdn2.unrealengine.com/fnce-33-30-textures-performancecups-3up-1560x1024-d6d477c5eade.jpg",
+  "loading_screen_image": "https://cdn2.unrealengine.com/en-fneco-33-00-competitive-discoverytile-performanceevaluation-1080x1920-1920x1080-0d97208eb6f0.jpg",
+  "playlist_title_image": "https://cdn2.unrealengine.com/en-fneco-33-00-competitive-discoverytile-performanceevaluation-1080x1920-1920x1080-0d97208eb6f0.jpg",
+  "metadata": {
+    "requireSystemFeatures": [
+      "SecureBoot",
+      "CryptoProcessor",
+      "IOMMU",
+      "IOSMinimumOSVersion",
+      "AndroidSecureDevice"
+    ],
+    "tournamentType": "WorkshopCup",
+    "webId": "S43_PerformanceEvaluationTrios",
+    "minimumAccountLevel": 350,
+    "DisqualifyType": "Window",
+    "AccountLockType": "Window"
+  },
+  "platforms": [
+    "XboxOneGDK",
+    "PS4",
+    "XCloud",
+    "Helios",
+    "Luna",
+    "IOS",
+    "XB1",
+    "XboxOne",
+    "XSX",
+    "Android",
+    "LunaMobile",
+    "Switch2",
+    "PS5",
+    "XCloudMobile",
+    "Mac",
+    "HeliosMobile",
+    "GFN",
+    "Switch",
+    "GFNMobile",
+    "Windows"
+  ],
+  "S43_PerformanceEvaluationAll_Event1Round1_ASIA": {
+    "beginTime_UNIX": 1796115600,
+    "beginTime_JST": "2026-12-01 18:00:00",
+    "endTime_UNIX": 1796122800,
+    "endTime_JST": "2026-12-01 20:00:00",
+    "playlistId": "Playlist_ShowdownTournament_FN_Trios",
+    "matchCap": 8,
+    "additionalRequirements": [
+      "eula:s43_perfeval_rules",
+      "adps:g-a81a33a3b9a7",
+      "mfa"
+    ],
+    "requireAllTokens": [
+      "PowerRankings_26_11_2026_Top200K"
+    ],
+    "requireAllTokensCaller": [],
+    "requireAnyTokens": [],
+    "requireAnyTokensCaller": [],
+    "requireNoneTokensCaller": [
+      "EpicAccountPrizingRestriction_v2",
+      "Permanent_Tournament_Ban"
+    ],
+    "ScoringRules": {
+      "S43_PerformanceEvaluation_Round1_DefaultLeaderboardDef": {
+        "scoringRuleSetId": "S43_ScoringRules_PerfEvalTrios",
+        "WindowLocation": "S43_PerformanceEvaluationAll_Event1Round1_ASIA",
+        "isMainWindowLeaderboard": true,
+        "useIndividualScores": false,
+        "onlyScoreTopN": -1,
+        "payouts": [
+          {
+            "scoreId": "",
+            "scoringType": "rank",
+            "threshold": 26,
+            "rewardType": "token",
+            "quantity": 1,
+            "value": "S43_PerformanceEvaluationAll_Event1Round2_ASIA"
+          }
+        ]
+      }
+    }
+  },
+  "S43_PerformanceEvaluationAll_Event1Round2_ASIA": {
+    "beginTime_UNIX": 1796126400,
+    "beginTime_JST": "2026-12-01 21:00:00",
+    "endTime_UNIX": 1796133600,
+    "endTime_JST": "2026-12-01 23:00:00",
+    "playlistId": "Playlist_ShowdownTournament_FN_Trios",
+    "matchCap": 4,
+    "additionalRequirements": [
+      "eula:s43_perfeval_rules",
+      "adps:g-a81a33a3b9a7",
+      "mfa"
+    ],
+    "requireAllTokens": [
+      "S43_PerformanceEvaluationAll_Event1Round2_ASIA"
+    ],
+    "requireAllTokensCaller": [],
+    "requireAnyTokens": [],
+    "requireAnyTokensCaller": [],
+    "requireNoneTokensCaller": [
+      "EpicAccountPrizingRestriction_v2",
+      "Permanent_Tournament_Ban"
+    ],
+    "ScoringRules": {
+      "S36_PerformanceEvaluation_Round2_DefaultLeaderboardDef": {
+        "scoringRuleSetId": "ScoringRules_PerformanceEvaluationRound2",
+        "WindowLocation": "S43_PerformanceEvaluationAll_Event1Round2_ASIA",
+        "isMainWindowLeaderboard": true,
+        "useIndividualScores": false,
+        "onlyScoreTopN": -1,
+        "payouts": [
+          {
+            "scoreId": "",
+            "scoringType": "value",
+            "threshold": 100,
+            "rewardType": "ecomm",
+            "quantity": 400,
+            "value": "USD"
+          },
+          {
+            "scoreId": "",
+            "scoringType": "value",
+            "threshold": 200,
+            "rewardType": "ecomm",
+            "quantity": 800,
+            "value": "USD"
+          },
+          {
+            "scoreId": "",
+            "scoringType": "value",
+            "threshold": 300,
+            "rewardType": "ecomm",
+            "quantity": 1200,
+            "value": "USD"
+          },
+          {
+            "scoreId": "",
+            "scoringType": "value",
+            "threshold": 400,
+            "rewardType": "ecomm",
+            "quantity": 1600,
+            "value": "USD"
+          }
+        ]
+      }
+    }
+  }
+}
