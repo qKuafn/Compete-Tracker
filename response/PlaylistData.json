@@ -5059,7 +5059,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM.GameplayMod_Phoebe_DM",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": true,
@@ -5091,11 +5092,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 6,
-          "promotedAt": "2026-12-07T19:36:54.985Z",
-          "promotion": 605,
-          "revisedAt": "2026-12-07T19:17:02.546Z",
-          "revision": 6
+          "headRevision": 7,
+          "promotedAt": "2026-12-09T16:56:42.311Z",
+          "promotion": 622,
+          "revisedAt": "2026-12-09T16:28:26.675Z",
+          "revision": 7
         }
       },
       "Playlist_SunflowerNoBuildSquad": {
@@ -5432,6 +5433,409 @@
           "revision": 2
         }
       },
+      "Playlist_BrotherBouquet_NoBuild_Duo": {
+        "assetData": {
+          "cloneOf": null,
+          "primaryAssetId": "FortPlaylistAthena:Playlist_BrotherBouquet_NoBuild_Duo",
+          "bEnablePlaylistXPLogging": false,
+          "bRewardsTrackPlacement": true,
+          "bRewardsAllowXPProgression": true,
+          "bRewardForRevivingTeammates": false,
+          "RewardsPlacementThreshold": "5",
+          "RewardTimePlayedType": "Default",
+          "RewardTimePlayedXPPerMinute": "-1",
+          "RewardTimePlayedXPFlatValue": "-1",
+          "CalendarEventsForEndOfMatchUpdate": [],
+          "RewardPlacementBonusType": "Duo",
+          "bAllowSinglePartyMatches": false,
+          "bRequeueAfterFailedSessionAssignment": true,
+          "bIsTournament": false,
+          "bIsLanTournament": false,
+          "bUseMultidivisionQueues": false,
+          "Strategy": "",
+          "CompetitivePointClamp": "100",
+          "BotVersionPlaylistName": "Playlist_Bots_NoBuildBR_Duo",
+          "MaxBucketCapacity": "-1",
+          "MaxPendingMatches": "-1",
+          "PriorityRatingExpansion": [],
+          "BracketDefinitions": [],
+          "FillRateTable": [
+            {
+              "MinMmr": "0",
+              "MaxMmr": "400",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.200000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "401",
+              "MaxMmr": "600",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "601",
+              "MaxMmr": "800",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "801",
+              "MaxMmr": "1000",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1001",
+              "MaxMmr": "1100",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1101",
+              "MaxMmr": "1200",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1201",
+              "MaxMmr": "1300",
+              "MinFillPct": "0.250000",
+              "MaxFillPct": "0.350000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1301",
+              "MaxMmr": "1400",
+              "MinFillPct": "0.400000",
+              "MaxFillPct": "0.700000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1401",
+              "MaxMmr": "1500",
+              "MinFillPct": "0.500000",
+              "MaxFillPct": "0.750000",
+              "MaxPriority": "119.000000"
+            },
+            {
+              "MinMmr": "1501",
+              "MaxMmr": "2000",
+              "MinFillPct": "0.500000",
+              "MaxFillPct": "0.850000",
+              "MaxPriority": "119.000000"
+            }
+          ],
+          "BotFillMMRCutoff": "-1",
+          "ForceOnlyBotsThreshold": "-1",
+          "PlayerRatingBrackets": [],
+          "MinBracketSize": "0",
+          "MaxBracketSize": "0",
+          "BracketBalanceMergeInterval": "",
+          "BracketBalanceSplitInterval": "",
+          "OutlierBracketBalanceMergeInterval": "",
+          "MinBracketPriority": "0.000000",
+          "MaxBracketPriority": "0.000000",
+          "MaxOutlierBracketPriority": "0.000000",
+          "MaxOutlierBracketMergeMmrGap": "0",
+          "MmrThresholdForPrioritySession": "0",
+          "MinBackfillMatchPlayers": "1",
+          "MaxTeamScoreAllowedForBackfill": "999",
+          "MinPlayersForPrivateServer": "0",
+          "MaxTeamScoreDiscrepancyPercent": "0.000000",
+          "bUsePlayerRating": true,
+          "bEnableRatingUpdate": true,
+          "bRestrictSquadFillToSoloPlayers": false,
+          "bIsRankedMode": false,
+          "bUseReloadRankedFormula": false,
+          "bUseRankScaling": false,
+          "bAllowBackfill": true,
+          "bCheckSquadFillMapForAvailableSlotsInBackfill": true,
+          "RankLossMax": "0.000000",
+          "RankLossFloorMod": "0.000000",
+          "KillerRankShare": "0.000000",
+          "RankScalingMinDelta": "-500.000000",
+          "RankScalingMaxDelta": "500.000000",
+          "RankScalingStandardDeviation": "400.000000",
+          "RankKillFarmCutoff": "0",
+          "RankKillFarmFloor": "0.000000",
+          "RankKillFarmMultiplier": "0.000000",
+          "DamageTakenMax": "0.000000",
+          "PlacementLossMin": "0.000000",
+          "PlacementGainMin": "0.000000",
+          "SeasonNumber": "-1",
+          "RankBonuses": {
+            "KillBonuses": [],
+            "PlacementBonuses": []
+          },
+          "RatingType": "brotherbouquet-nobuild",
+          "bLimitedPoolMatchmakingEnabled": false,
+          "bAllowedInLeto": true,
+          "bEnableDynamicBotBackfill": false,
+          "bRequireCrossplayEnabled": true,
+          "LastQueuedPlaylistPriority": "-1",
+          "bAllowInGameMatchMaking": true,
+          "bAllowReturnToMatchmakingOriginOnMatchEnd": false,
+          "bAllowBotsInHumanTeams": false,
+          "bForceNewPlayerStateOnReconnect": false,
+          "bShouldErrorOnAdditionalContentFailure": false,
+          "bRemoveFromSquadOnLogout": false,
+          "bUseKeepTogetherId": false,
+          "bForceEncryptionKeychainRefresh": false,
+          "DADTestValue": "0",
+          "DelayForPreServerTransitionAnimation": "0.000000",
+          "KeepTogetherIdExpirationInSeconds": "1200",
+          "RequiredEntitlementToken": "",
+          "WinConditionPlayersRemaining": "1",
+          "WinConditionType": "MutatorControlledChinaSupported",
+          "bIsLargeTeamGame": false,
+          "bShouldSpreadTeams": true,
+          "bIgnoreDefaultQuests": false,
+          "bDisallowMultipleWeaponsOfType": false,
+          "bAllowEditingEnemyWalls": false,
+          "bIgnoreGameModeStartingInventory": false,
+          "ForceKickAfterDeathMode": "Disabled",
+          "QuickbarSelectionPreservationMode": "KeepSelectionWhenRespawning",
+          "LootDropRounds": "1",
+          "ForceKickAfterDeathTime": "0.000000",
+          "InventorySystemConfiguration": "/Itemization/BRStyle/ItemizationConfiguration_FNBR.ItemizationConfiguration_FNBR",
+          "bRequirePickaxeInStartingInventory": true,
+          "bForceDefaultPickaxe": true,
+          "bDisableFirstTimeEquipAnimations": true,
+          "DestructedBuildingInGridTimeout": "0.000000",
+          "bTeamFilterDestructedBuildingsInGrid": true,
+          "bOwnerFilterDestructedBuildingsInGrid": false,
+          "bEnableBuildingCreatedEvent": false,
+          "bVehiclesDestroyAllBuildingSMActorsOnContact": false,
+          "MaximumAspectRatio": "0.000000",
+          "bAutoAcquireSpawnChip": false,
+          "bAutoAcquireSpawnChipOnExpiration": false,
+          "bRebootCardAcquisitionAtSpawnMachinesEnabled": true,
+          "MinTimeBeforeRespawnCameraFade": "3.000000",
+          "bForceCameraFadeOnRespawn": true,
+          "bRespawnInAir": true,
+          "RespawnType": "None",
+          "bSkipWarmup": false,
+          "bSkipAircraft": false,
+          "bAllowWarmupPlayerStartInSetupPhase": true,
+          "WarmupStartRequiredPlayerPercent": "0.100000",
+          "WarmupEarlyRequiredPlayerPercent": "0.000000",
+          "WarmupCountdownDuration": "0.000000",
+          "WarmupEarlyCountdownDuration": "0.000000",
+          "AirCraftBehavior": "Default",
+          "bUseCustomAircraftPathSelection": false,
+          "bUseSameDirectionForOpposingAircraft": false,
+          "bAircraftDropOnlyWithinSafeZone": false,
+          "AircraftPathOffsetFromMapCenterMin": "0.000000",
+          "AircraftPathOffsetFromMapCenterMax": "0.000000",
+          "AircraftPathMidpointSelectionRadiusMin": "20000.000000",
+          "AircraftPathMidpointSelectionRadiusMax": "40000.000000",
+          "LastStepPushAircraftCenterLine_Magnitude": "0.000000",
+          "LastStepPushAircraftCenterLine_Direction": "0.000000",
+          "bDisableAudioShapes": false,
+          "NonRenderedCharacterAnimationScale": "1.000000",
+          "PlaylistMissionGen": "/BrotherBouquet/MissionGens/MissionGen_BrotherBouquetNoBuildDuo.MissionGen_BrotherBouquetNoBuildDuo_C",
+          "UIDisplaySubName": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "",
+            "NativeString": "",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "bForceLTMLoadingScreenBackground": false,
+          "bLimitedTimeMode": false,
+          "bDisable_ReportAPlayerReason_TeamingUpWithEnemies_WhileInGame": false,
+          "bDisplayScoreInHUD": false,
+          "bDisplayRespawnWidget": false,
+          "bDisableMatchStatsDisplay": false,
+          "bEnforceFullSquadInUI": false,
+          "bShowEliminationIndicatorForSelf": false,
+          "bShowEliminationIndicatorForSquadmates": true,
+          "bShowEliminationIndicatorForTeammates": true,
+          "bShowEliminationIndicatorForEnemies": false,
+          "bLeaderboardDisplaysIndividuals": true,
+          "bUsePointLeaderAsTeamLeaderInLeaderboard": true,
+          "TypeOfLeaderboard": "Score",
+          "ReplayChunkTimeSeconds": "0.000000",
+          "CustomGameChannel": "Squad",
+          "bForceEnableProximityVoiceChat": false,
+          "bEnableCustomProximityChatPriorityList": false,
+          "ProximityVoiceChatAttenuationSettings": "",
+          "ProximityChatPriorityListProvider": "",
+          "MapScaleOverride": "0.000000",
+          "ServerMaxTickRate": "UseDefault",
+          "bDrawCreativeDynamicIslands": false,
+          "bUseAsyncPhysics": true,
+          "bShouldServerReplicateInactivePlayerStates": true,
+          "bOverrideServerPerClientMaxAI": false,
+          "ServerPerClientMaxAI": "-1",
+          "ServerMaxInactivePlayers": "100",
+          "ServerInactivePlayerStateLifeSpan": "0.000000",
+          "SafeZoneStartUp": "UseDefaultGameBehavior",
+          "StormEffectDelay": "120.000000",
+          "bWarmUpInStorm": false,
+          "bDisplayFinalStormPosition": false,
+          "bDrawLineToStormCircleIfOutside": true,
+          "LastSafeZoneIndex": "-1",
+          "TouchInputSettingsOverride": "",
+          "bUseDefaultSupplyDrops": true,
+          "bPlaylistUsesCustomCharacterParts": false,
+          "NetActorDiscoveryBudgetInKBytesPerSec": "0",
+          "bEnableCreativeMode": false,
+          "bEnableSpawningStartup": true,
+          "bAllowTeamSwitching": false,
+          "bShowTeamSelectButton": false,
+          "bAllowLayoutRequirementsFeature": false,
+          "bUseCreativeStarterIsland": false,
+          "bForceCustomMinigame": false,
+          "bPreloadAthenaMapsForMatchmaking": true,
+          "bUsesAnimationSharing": false,
+          "bAllowBroadcasting": false,
+          "bAllowSpectateAPartyMember": true,
+          "bActivateCurie": true,
+          "CurieManagerConfigOverrides": [],
+          "PlaylistStatId": "-1",
+          "bEnableStatsV2Stats": true,
+          "WaitForServerInitializationTimeoutSecondsOverride": "-1.000000",
+          "FortReleaseVersion": {
+            "VersionName": "44.00"
+          },
+          "PlaylistId": "10",
+          "PlaylistName": "Playlist_BrotherBouquet_NoBuild_Duo",
+          "GameType": "ZeroBuild",
+          "MinPlayers": "20",
+          "MaxPlayers": "100",
+          "MaxPriority": "0.000000",
+          "bUnderfillMatchmaking": false,
+          "UnderfilledMaxPlayers": "0",
+          "bOverrideMaxPlayers": true,
+          "MaxHumanAndBotParticipants": "100",
+          "MaxTeamCount": "100",
+          "MaxTeamSize": "2",
+          "MaxSocialPartySize": "2",
+          "MaxSquadSize": "2",
+          "MaxSquads": "-1",
+          "EnforceSquadFill": true,
+          "bAllowSquadFillOption": true,
+          "bShouldFillWhenNoSquadFillOption": false,
+          "bAllowJoinInProgress": false,
+          "JoinInProgressMatchType": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "",
+            "NativeString": "",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "EndOfMatchXpFirstElim": "50",
+          "EndOfMatchXpMultiplier": "20",
+          "bEnableBackfillDuringWarmupPhase": false,
+          "TimeAfterWarmupToDisableBackfill": "5.000000",
+          "RichPresenceAssetName": "duos",
+          "bAllowKeepPlayingTogether": true,
+          "bAllowPartyRift": false,
+          "bAllowSquadSizeTracking": true,
+          "BuiltInGameFeaturePluginsToLoad": [],
+          "DefaultFirstTeam": "3",
+          "DefaultLastTeam": "102",
+          "GameplayTagContainer": {
+            "GameplayTags": [
+              {
+                "TagName": "Athena.Playlist.DefaultXP"
+              },
+              {
+                "TagName": "Athena.Playlist.Default"
+              },
+              {
+                "TagName": "Athena.Playlist.Core"
+              },
+              {
+                "TagName": "Athena.Playlist.Duo"
+              },
+              {
+                "TagName": "Athena.Plugin.GameMod.Gasket"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildingMaterials"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildBR.Duo"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildBR.PluginLoot"
+              },
+              {
+                "TagName": "Plugin.Playlist.ZeroBuild"
+              },
+              {
+                "TagName": "Athena.Playlist.TrapsInNoBuild"
+              },
+              {
+                "TagName": "Athena.Playlist.BrotherBouquet"
+              },
+              {
+                "TagName": "Behavior.Playlist.FirstPersonCamera"
+              }
+            ]
+          },
+          "FriendlyFireType": "Off",
+          "bUseFriendlyFireAimAssist": false,
+          "LootLevel": "2",
+          "BuildingLevelOverride": "0",
+          "DBNOType": "On",
+          "SkippedGamePhaseNotification": [],
+          "ModifierList": [
+            "/BRPlaylists/Athena/Playlists/NoBuildBR/MaterialDropOnElim_NoBuild.MaterialDropOnElim_NoBuild",
+            "/Game/Athena/Playlists/ContextTutorial/ContextTutorial_AthenaContextTutorial.ContextTutorial_AthenaContextTutorial",
+            "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM_Duo.GameplayMod_Phoebe_DM_Duo",
+            "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
+            "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2"
+          ],
+          "bIgnoreWeatherEvents": false,
+          "bIsDefaultPlaylist": true,
+          "UIDisplayName": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "9D82C1504C210990E6FC8CAB9B2A181B",
+            "NativeString": "Zero Build - Duos",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "UIDescription": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "",
+            "NativeString": "",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "LootTierData": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeLTD_NoBuildBR.AthenaCompositeLTD_NoBuildBR",
+          "LootPackages": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeLP_NoBuildBR.AthenaCompositeLP_NoBuildBR",
+          "GameData": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeGameData_NoBuildBRDuo.AthenaCompositeGameData_NoBuildBRDuo",
+          "GarbageCollectionFrequency": "0.000000",
+          "ServerPerformanceEventFrequency": "0.000000",
+          "ServerMetricsEventFrequency": "60.000000",
+          "bUseLocalizationService": false,
+          "GameFeaturePluginURLsToLoad": []
+        },
+        "meta": {
+          "headRevision": 5,
+          "promotedAt": "2026-12-09T19:42:59.089Z",
+          "promotion": 628,
+          "revisedAt": "2026-12-09T19:31:00.943Z",
+          "revision": 4
+        }
+      },
       "Playlist_ShowdownTournament_FN_NoBuildBR_RC_Solo": {
         "assetData": {
           "cloneOf": null,
@@ -5766,7 +6170,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM_Solo.GameplayMod_Phoebe_DM_Solo",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": false,
@@ -5798,11 +6203,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 3,
-          "promotedAt": "2026-12-07T19:36:54.309Z",
-          "promotion": 592,
-          "revisedAt": "2026-12-07T18:03:00.322Z",
-          "revision": 3
+          "headRevision": 4,
+          "promotedAt": "2026-12-09T16:56:41.548Z",
+          "promotion": 618,
+          "revisedAt": "2026-12-09T16:27:34.670Z",
+          "revision": 4
         }
       },
       "Playlist_ShowdownTournament_PiperBootNoBuildDuos_NPM": {
@@ -7875,7 +8280,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM_Solo.GameplayMod_Phoebe_DM_Solo",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": false,
@@ -7907,11 +8313,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 3,
-          "promotedAt": "2026-12-07T19:36:53.886Z",
-          "promotion": 584,
-          "revisedAt": "2026-12-07T19:08:50.772Z",
-          "revision": 3
+          "headRevision": 4,
+          "promotedAt": "2026-12-09T16:56:41.929Z",
+          "promotion": 620,
+          "revisedAt": "2026-12-09T16:28:00.741Z",
+          "revision": 4
         }
       },
       "Playlist_ShowdownTournament_FP_BrotherBouquetSquads_NPM": {
@@ -13710,6 +14116,409 @@
           "revision": 3
         }
       },
+      "Playlist_BrotherBouquet_NoBuild_Solo": {
+        "assetData": {
+          "cloneOf": null,
+          "primaryAssetId": "FortPlaylistAthena:Playlist_BrotherBouquet_NoBuild_Solo",
+          "bEnablePlaylistXPLogging": false,
+          "bRewardsTrackPlacement": true,
+          "bRewardsAllowXPProgression": true,
+          "bRewardForRevivingTeammates": false,
+          "RewardsPlacementThreshold": "3",
+          "RewardTimePlayedType": "Default",
+          "RewardTimePlayedXPPerMinute": "-1",
+          "RewardTimePlayedXPFlatValue": "-1",
+          "CalendarEventsForEndOfMatchUpdate": [],
+          "RewardPlacementBonusType": "Solo",
+          "bAllowSinglePartyMatches": false,
+          "bRequeueAfterFailedSessionAssignment": true,
+          "bIsTournament": false,
+          "bIsLanTournament": false,
+          "bUseMultidivisionQueues": false,
+          "Strategy": "",
+          "CompetitivePointClamp": "100",
+          "BotVersionPlaylistName": "Playlist_Bots_NoBuildBR_Solo",
+          "MaxBucketCapacity": "-1",
+          "MaxPendingMatches": "-1",
+          "PriorityRatingExpansion": [],
+          "BracketDefinitions": [],
+          "FillRateTable": [
+            {
+              "MinMmr": "0",
+              "MaxMmr": "400",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.200000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "401",
+              "MaxMmr": "600",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "601",
+              "MaxMmr": "800",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "801",
+              "MaxMmr": "1000",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1001",
+              "MaxMmr": "1100",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1101",
+              "MaxMmr": "1200",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1201",
+              "MaxMmr": "1300",
+              "MinFillPct": "0.250000",
+              "MaxFillPct": "0.350000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1301",
+              "MaxMmr": "1400",
+              "MinFillPct": "0.400000",
+              "MaxFillPct": "0.700000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1401",
+              "MaxMmr": "1500",
+              "MinFillPct": "0.500000",
+              "MaxFillPct": "0.750000",
+              "MaxPriority": "119.000000"
+            },
+            {
+              "MinMmr": "1501",
+              "MaxMmr": "2000",
+              "MinFillPct": "0.500000",
+              "MaxFillPct": "0.850000",
+              "MaxPriority": "119.000000"
+            }
+          ],
+          "BotFillMMRCutoff": "-1",
+          "ForceOnlyBotsThreshold": "-1",
+          "PlayerRatingBrackets": [],
+          "MinBracketSize": "0",
+          "MaxBracketSize": "0",
+          "BracketBalanceMergeInterval": "",
+          "BracketBalanceSplitInterval": "",
+          "OutlierBracketBalanceMergeInterval": "",
+          "MinBracketPriority": "0.000000",
+          "MaxBracketPriority": "0.000000",
+          "MaxOutlierBracketPriority": "0.000000",
+          "MaxOutlierBracketMergeMmrGap": "0",
+          "MmrThresholdForPrioritySession": "0",
+          "MinBackfillMatchPlayers": "1",
+          "MaxTeamScoreAllowedForBackfill": "999",
+          "MinPlayersForPrivateServer": "0",
+          "MaxTeamScoreDiscrepancyPercent": "0.000000",
+          "bUsePlayerRating": true,
+          "bEnableRatingUpdate": true,
+          "bRestrictSquadFillToSoloPlayers": false,
+          "bIsRankedMode": false,
+          "bUseReloadRankedFormula": false,
+          "bUseRankScaling": false,
+          "bAllowBackfill": true,
+          "bCheckSquadFillMapForAvailableSlotsInBackfill": true,
+          "RankLossMax": "0.000000",
+          "RankLossFloorMod": "0.000000",
+          "KillerRankShare": "0.000000",
+          "RankScalingMinDelta": "-500.000000",
+          "RankScalingMaxDelta": "500.000000",
+          "RankScalingStandardDeviation": "400.000000",
+          "RankKillFarmCutoff": "0",
+          "RankKillFarmFloor": "0.000000",
+          "RankKillFarmMultiplier": "0.000000",
+          "DamageTakenMax": "0.000000",
+          "PlacementLossMin": "0.000000",
+          "PlacementGainMin": "0.000000",
+          "SeasonNumber": "-1",
+          "RankBonuses": {
+            "KillBonuses": [],
+            "PlacementBonuses": []
+          },
+          "RatingType": "brotherbouquet-nobuild",
+          "bLimitedPoolMatchmakingEnabled": true,
+          "bAllowedInLeto": false,
+          "bEnableDynamicBotBackfill": false,
+          "bRequireCrossplayEnabled": true,
+          "LastQueuedPlaylistPriority": "-1",
+          "bAllowInGameMatchMaking": true,
+          "bAllowReturnToMatchmakingOriginOnMatchEnd": false,
+          "bAllowBotsInHumanTeams": false,
+          "bForceNewPlayerStateOnReconnect": false,
+          "bShouldErrorOnAdditionalContentFailure": false,
+          "bRemoveFromSquadOnLogout": false,
+          "bUseKeepTogetherId": false,
+          "bForceEncryptionKeychainRefresh": false,
+          "DADTestValue": "0",
+          "DelayForPreServerTransitionAnimation": "0.000000",
+          "KeepTogetherIdExpirationInSeconds": "1200",
+          "RequiredEntitlementToken": "",
+          "WinConditionPlayersRemaining": "1",
+          "WinConditionType": "MutatorControlledChinaSupported",
+          "bIsLargeTeamGame": false,
+          "bShouldSpreadTeams": true,
+          "bIgnoreDefaultQuests": false,
+          "bDisallowMultipleWeaponsOfType": false,
+          "bAllowEditingEnemyWalls": false,
+          "bIgnoreGameModeStartingInventory": false,
+          "ForceKickAfterDeathMode": "Disabled",
+          "QuickbarSelectionPreservationMode": "KeepSelectionWhenRespawning",
+          "LootDropRounds": "1",
+          "ForceKickAfterDeathTime": "0.000000",
+          "InventorySystemConfiguration": "/Itemization/BRStyle/ItemizationConfiguration_FNBR.ItemizationConfiguration_FNBR",
+          "bRequirePickaxeInStartingInventory": true,
+          "bForceDefaultPickaxe": true,
+          "bDisableFirstTimeEquipAnimations": true,
+          "DestructedBuildingInGridTimeout": "0.000000",
+          "bTeamFilterDestructedBuildingsInGrid": true,
+          "bOwnerFilterDestructedBuildingsInGrid": false,
+          "bEnableBuildingCreatedEvent": false,
+          "bVehiclesDestroyAllBuildingSMActorsOnContact": false,
+          "MaximumAspectRatio": "0.000000",
+          "bAutoAcquireSpawnChip": false,
+          "bAutoAcquireSpawnChipOnExpiration": false,
+          "bRebootCardAcquisitionAtSpawnMachinesEnabled": true,
+          "MinTimeBeforeRespawnCameraFade": "3.000000",
+          "bForceCameraFadeOnRespawn": true,
+          "bRespawnInAir": true,
+          "RespawnType": "None",
+          "bSkipWarmup": false,
+          "bSkipAircraft": false,
+          "bAllowWarmupPlayerStartInSetupPhase": true,
+          "WarmupStartRequiredPlayerPercent": "0.100000",
+          "WarmupEarlyRequiredPlayerPercent": "0.000000",
+          "WarmupCountdownDuration": "0.000000",
+          "WarmupEarlyCountdownDuration": "0.000000",
+          "AirCraftBehavior": "Default",
+          "bUseCustomAircraftPathSelection": false,
+          "bUseSameDirectionForOpposingAircraft": false,
+          "bAircraftDropOnlyWithinSafeZone": false,
+          "AircraftPathOffsetFromMapCenterMin": "0.000000",
+          "AircraftPathOffsetFromMapCenterMax": "0.000000",
+          "AircraftPathMidpointSelectionRadiusMin": "20000.000000",
+          "AircraftPathMidpointSelectionRadiusMax": "40000.000000",
+          "LastStepPushAircraftCenterLine_Magnitude": "0.000000",
+          "LastStepPushAircraftCenterLine_Direction": "0.000000",
+          "bDisableAudioShapes": false,
+          "NonRenderedCharacterAnimationScale": "1.000000",
+          "PlaylistMissionGen": "/BrotherBouquet/MissionGens/MissionGen_BrotherBouquetNoBuildSolo.MissionGen_BrotherBouquetNoBuildSolo_C",
+          "UIDisplaySubName": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "",
+            "NativeString": "",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "bForceLTMLoadingScreenBackground": false,
+          "bLimitedTimeMode": false,
+          "bDisable_ReportAPlayerReason_TeamingUpWithEnemies_WhileInGame": false,
+          "bDisplayScoreInHUD": false,
+          "bDisplayRespawnWidget": false,
+          "bDisableMatchStatsDisplay": false,
+          "bEnforceFullSquadInUI": false,
+          "bShowEliminationIndicatorForSelf": false,
+          "bShowEliminationIndicatorForSquadmates": true,
+          "bShowEliminationIndicatorForTeammates": true,
+          "bShowEliminationIndicatorForEnemies": false,
+          "bLeaderboardDisplaysIndividuals": true,
+          "bUsePointLeaderAsTeamLeaderInLeaderboard": true,
+          "TypeOfLeaderboard": "Score",
+          "ReplayChunkTimeSeconds": "0.000000",
+          "CustomGameChannel": "Squad",
+          "bForceEnableProximityVoiceChat": false,
+          "bEnableCustomProximityChatPriorityList": false,
+          "ProximityVoiceChatAttenuationSettings": "",
+          "ProximityChatPriorityListProvider": "",
+          "MapScaleOverride": "0.000000",
+          "ServerMaxTickRate": "UseDefault",
+          "bDrawCreativeDynamicIslands": false,
+          "bUseAsyncPhysics": true,
+          "bShouldServerReplicateInactivePlayerStates": true,
+          "bOverrideServerPerClientMaxAI": false,
+          "ServerPerClientMaxAI": "-1",
+          "ServerMaxInactivePlayers": "100",
+          "ServerInactivePlayerStateLifeSpan": "0.000000",
+          "SafeZoneStartUp": "UseDefaultGameBehavior",
+          "StormEffectDelay": "120.000000",
+          "bWarmUpInStorm": false,
+          "bDisplayFinalStormPosition": false,
+          "bDrawLineToStormCircleIfOutside": true,
+          "LastSafeZoneIndex": "-1",
+          "TouchInputSettingsOverride": "",
+          "bUseDefaultSupplyDrops": true,
+          "bPlaylistUsesCustomCharacterParts": false,
+          "NetActorDiscoveryBudgetInKBytesPerSec": "0",
+          "bEnableCreativeMode": false,
+          "bEnableSpawningStartup": true,
+          "bAllowTeamSwitching": false,
+          "bShowTeamSelectButton": false,
+          "bAllowLayoutRequirementsFeature": false,
+          "bUseCreativeStarterIsland": false,
+          "bForceCustomMinigame": false,
+          "bPreloadAthenaMapsForMatchmaking": true,
+          "bUsesAnimationSharing": false,
+          "bAllowBroadcasting": false,
+          "bAllowSpectateAPartyMember": true,
+          "bActivateCurie": true,
+          "CurieManagerConfigOverrides": [],
+          "PlaylistStatId": "-1",
+          "bEnableStatsV2Stats": true,
+          "WaitForServerInitializationTimeoutSecondsOverride": "-1.000000",
+          "FortReleaseVersion": {
+            "VersionName": "44.00"
+          },
+          "PlaylistId": "2",
+          "PlaylistName": "Playlist_BrotherBouquet_NoBuild_Solo",
+          "GameType": "ZeroBuild",
+          "MinPlayers": "20",
+          "MaxPlayers": "100",
+          "MaxPriority": "0.000000",
+          "bUnderfillMatchmaking": false,
+          "UnderfilledMaxPlayers": "0",
+          "bOverrideMaxPlayers": true,
+          "MaxHumanAndBotParticipants": "100",
+          "MaxTeamCount": "100",
+          "MaxTeamSize": "1",
+          "MaxSocialPartySize": "1",
+          "MaxSquadSize": "1",
+          "MaxSquads": "-1",
+          "EnforceSquadFill": true,
+          "bAllowSquadFillOption": true,
+          "bShouldFillWhenNoSquadFillOption": false,
+          "bAllowJoinInProgress": false,
+          "JoinInProgressMatchType": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "",
+            "NativeString": "",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "EndOfMatchXpFirstElim": "50",
+          "EndOfMatchXpMultiplier": "20",
+          "bEnableBackfillDuringWarmupPhase": false,
+          "TimeAfterWarmupToDisableBackfill": "5.000000",
+          "RichPresenceAssetName": "solos",
+          "bAllowKeepPlayingTogether": false,
+          "bAllowPartyRift": false,
+          "bAllowSquadSizeTracking": true,
+          "BuiltInGameFeaturePluginsToLoad": [],
+          "DefaultFirstTeam": "3",
+          "DefaultLastTeam": "102",
+          "GameplayTagContainer": {
+            "GameplayTags": [
+              {
+                "TagName": "Athena.Playlist.DefaultXP"
+              },
+              {
+                "TagName": "Athena.Playlist.Default"
+              },
+              {
+                "TagName": "Athena.Playlist.Core"
+              },
+              {
+                "TagName": "Athena.Playlist.Solo"
+              },
+              {
+                "TagName": "Athena.Plugin.GameMod.Gasket"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildingMaterials"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildBR.Solo"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildBR.PluginLoot"
+              },
+              {
+                "TagName": "Plugin.Playlist.ZeroBuild"
+              },
+              {
+                "TagName": "Athena.Playlist.TrapsInNoBuild"
+              },
+              {
+                "TagName": "Athena.Playlist.BrotherBouquet"
+              },
+              {
+                "TagName": "Behavior.Playlist.FirstPersonCamera"
+              }
+            ]
+          },
+          "FriendlyFireType": "Off",
+          "bUseFriendlyFireAimAssist": false,
+          "LootLevel": "1",
+          "BuildingLevelOverride": "0",
+          "DBNOType": "On",
+          "SkippedGamePhaseNotification": [],
+          "ModifierList": [
+            "/BRPlaylists/Athena/Playlists/NoBuildBR/MaterialDropOnElim_NoBuild.MaterialDropOnElim_NoBuild",
+            "/Game/Athena/Playlists/ContextTutorial/ContextTutorial_AthenaContextTutorial.ContextTutorial_AthenaContextTutorial",
+            "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM_Solo.GameplayMod_Phoebe_DM_Solo",
+            "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
+            "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2"
+          ],
+          "bIgnoreWeatherEvents": false,
+          "bIsDefaultPlaylist": true,
+          "UIDisplayName": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "95A9D37F4388AEE9ACBCA2BBDD844575",
+            "NativeString": "Zero Build - Solo",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "UIDescription": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "E8506B4C405737C3BF4F39A4D3471B01",
+            "NativeString": "Go it alone in a battle to be the last one standing.",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "LootTierData": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeLTD_NoBuildBR.AthenaCompositeLTD_NoBuildBR",
+          "LootPackages": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeLP_NoBuildBR.AthenaCompositeLP_NoBuildBR",
+          "GameData": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeGameData_NoBuildBRSolo.AthenaCompositeGameData_NoBuildBRSolo",
+          "GarbageCollectionFrequency": "0.000000",
+          "ServerPerformanceEventFrequency": "0.000000",
+          "ServerMetricsEventFrequency": "60.000000",
+          "bUseLocalizationService": false,
+          "GameFeaturePluginURLsToLoad": []
+        },
+        "meta": {
+          "headRevision": 5,
+          "promotedAt": "2026-12-09T19:42:59.011Z",
+          "promotion": 627,
+          "revisedAt": "2026-12-09T19:38:41.511Z",
+          "revision": 4
+        }
+      },
       "Playlist_SunflowerSolo": {
         "assetData": {
           "cloneOf": null,
@@ -16192,7 +17001,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM.GameplayMod_Phoebe_DM",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": true,
@@ -16224,11 +17034,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 6,
-          "promotedAt": "2026-12-07T19:36:55.083Z",
-          "promotion": 607,
-          "revisedAt": "2026-12-07T19:17:39.544Z",
-          "revision": 6
+          "headRevision": 7,
+          "promotedAt": "2026-12-09T16:56:42.686Z",
+          "promotion": 624,
+          "revisedAt": "2026-12-09T16:28:52.417Z",
+          "revision": 7
         }
       },
       "Playlist_ForbiddenFruitNoBuildBRStack": {
@@ -20390,7 +21200,8 @@
           "ModifierList": [
             "/Game/Athena/Playlists/Showdown/ShowdownAbilityModifier.ShowdownAbilityModifier",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": false,
@@ -20422,11 +21233,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 4,
-          "promotedAt": "2026-12-07T19:36:53.584Z",
-          "promotion": 578,
-          "revisedAt": "2026-12-07T19:06:57.161Z",
-          "revision": 4
+          "headRevision": 5,
+          "promotedAt": "2026-12-09T16:56:41.738Z",
+          "promotion": 619,
+          "revisedAt": "2026-12-09T16:27:47.481Z",
+          "revision": 5
         }
       },
       "Playlist_ShowdownTournament_RE_PunchBerryNoBuildDuo_NPM": {
@@ -23558,7 +24369,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM.GameplayMod_Phoebe_DM",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": true,
@@ -23590,11 +24402,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 6,
-          "promotedAt": "2026-12-07T19:36:55.035Z",
-          "promotion": 606,
-          "revisedAt": "2026-12-07T19:17:21.298Z",
-          "revision": 6
+          "headRevision": 7,
+          "promotedAt": "2026-12-09T16:56:42.497Z",
+          "promotion": 623,
+          "revisedAt": "2026-12-09T16:28:39.537Z",
+          "revision": 7
         }
       },
       "Playlist_ShowdownTournament_DashBerryNoBuildDuo_NPM": {
@@ -27331,6 +28143,409 @@
           "promotion": 25,
           "revisedAt": "2026-12-01T22:37:41.213Z",
           "revision": 2
+        }
+      },
+      "Playlist_BrotherBouquet_NoBuild_Squad": {
+        "assetData": {
+          "cloneOf": null,
+          "primaryAssetId": "FortPlaylistAthena:Playlist_BrotherBouquet_NoBuild_Squad",
+          "bEnablePlaylistXPLogging": false,
+          "bRewardsTrackPlacement": true,
+          "bRewardsAllowXPProgression": true,
+          "bRewardForRevivingTeammates": false,
+          "RewardsPlacementThreshold": "3",
+          "RewardTimePlayedType": "Default",
+          "RewardTimePlayedXPPerMinute": "-1",
+          "RewardTimePlayedXPFlatValue": "-1",
+          "CalendarEventsForEndOfMatchUpdate": [],
+          "RewardPlacementBonusType": "Squad",
+          "bAllowSinglePartyMatches": false,
+          "bRequeueAfterFailedSessionAssignment": true,
+          "bIsTournament": false,
+          "bIsLanTournament": false,
+          "bUseMultidivisionQueues": false,
+          "Strategy": "",
+          "CompetitivePointClamp": "100",
+          "BotVersionPlaylistName": "Playlist_Bots_NoBuildBR_Squad",
+          "MaxBucketCapacity": "-1",
+          "MaxPendingMatches": "-1",
+          "PriorityRatingExpansion": [],
+          "BracketDefinitions": [],
+          "FillRateTable": [
+            {
+              "MinMmr": "0",
+              "MaxMmr": "400",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.200000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "401",
+              "MaxMmr": "600",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "601",
+              "MaxMmr": "800",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "801",
+              "MaxMmr": "1000",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1001",
+              "MaxMmr": "1100",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1101",
+              "MaxMmr": "1200",
+              "MinFillPct": "0.200000",
+              "MaxFillPct": "0.250000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1201",
+              "MaxMmr": "1300",
+              "MinFillPct": "0.250000",
+              "MaxFillPct": "0.350000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1301",
+              "MaxMmr": "1400",
+              "MinFillPct": "0.400000",
+              "MaxFillPct": "0.700000",
+              "MaxPriority": "60.000000"
+            },
+            {
+              "MinMmr": "1401",
+              "MaxMmr": "1500",
+              "MinFillPct": "0.500000",
+              "MaxFillPct": "0.750000",
+              "MaxPriority": "119.000000"
+            },
+            {
+              "MinMmr": "1501",
+              "MaxMmr": "2000",
+              "MinFillPct": "0.500000",
+              "MaxFillPct": "0.850000",
+              "MaxPriority": "119.000000"
+            }
+          ],
+          "BotFillMMRCutoff": "-1",
+          "ForceOnlyBotsThreshold": "-1",
+          "PlayerRatingBrackets": [],
+          "MinBracketSize": "0",
+          "MaxBracketSize": "0",
+          "BracketBalanceMergeInterval": "",
+          "BracketBalanceSplitInterval": "",
+          "OutlierBracketBalanceMergeInterval": "",
+          "MinBracketPriority": "0.000000",
+          "MaxBracketPriority": "0.000000",
+          "MaxOutlierBracketPriority": "0.000000",
+          "MaxOutlierBracketMergeMmrGap": "0",
+          "MmrThresholdForPrioritySession": "0",
+          "MinBackfillMatchPlayers": "1",
+          "MaxTeamScoreAllowedForBackfill": "999",
+          "MinPlayersForPrivateServer": "0",
+          "MaxTeamScoreDiscrepancyPercent": "0.000000",
+          "bUsePlayerRating": true,
+          "bEnableRatingUpdate": true,
+          "bRestrictSquadFillToSoloPlayers": false,
+          "bIsRankedMode": false,
+          "bUseReloadRankedFormula": false,
+          "bUseRankScaling": false,
+          "bAllowBackfill": true,
+          "bCheckSquadFillMapForAvailableSlotsInBackfill": true,
+          "RankLossMax": "0.000000",
+          "RankLossFloorMod": "0.000000",
+          "KillerRankShare": "0.000000",
+          "RankScalingMinDelta": "-500.000000",
+          "RankScalingMaxDelta": "500.000000",
+          "RankScalingStandardDeviation": "400.000000",
+          "RankKillFarmCutoff": "0",
+          "RankKillFarmFloor": "0.000000",
+          "RankKillFarmMultiplier": "0.000000",
+          "DamageTakenMax": "0.000000",
+          "PlacementLossMin": "0.000000",
+          "PlacementGainMin": "0.000000",
+          "SeasonNumber": "-1",
+          "RankBonuses": {
+            "KillBonuses": [],
+            "PlacementBonuses": []
+          },
+          "RatingType": "brotherbouquet-nobuild",
+          "bLimitedPoolMatchmakingEnabled": false,
+          "bAllowedInLeto": true,
+          "bEnableDynamicBotBackfill": false,
+          "bRequireCrossplayEnabled": true,
+          "LastQueuedPlaylistPriority": "-1",
+          "bAllowInGameMatchMaking": true,
+          "bAllowReturnToMatchmakingOriginOnMatchEnd": false,
+          "bAllowBotsInHumanTeams": false,
+          "bForceNewPlayerStateOnReconnect": false,
+          "bShouldErrorOnAdditionalContentFailure": false,
+          "bRemoveFromSquadOnLogout": false,
+          "bUseKeepTogetherId": false,
+          "bForceEncryptionKeychainRefresh": false,
+          "DADTestValue": "0",
+          "DelayForPreServerTransitionAnimation": "0.000000",
+          "KeepTogetherIdExpirationInSeconds": "1200",
+          "RequiredEntitlementToken": "",
+          "WinConditionPlayersRemaining": "1",
+          "WinConditionType": "MutatorControlledChinaSupported",
+          "bIsLargeTeamGame": false,
+          "bShouldSpreadTeams": true,
+          "bIgnoreDefaultQuests": false,
+          "bDisallowMultipleWeaponsOfType": false,
+          "bAllowEditingEnemyWalls": false,
+          "bIgnoreGameModeStartingInventory": false,
+          "ForceKickAfterDeathMode": "Disabled",
+          "QuickbarSelectionPreservationMode": "KeepSelectionWhenRespawning",
+          "LootDropRounds": "1",
+          "ForceKickAfterDeathTime": "0.000000",
+          "InventorySystemConfiguration": "/Itemization/BRStyle/ItemizationConfiguration_FNBR.ItemizationConfiguration_FNBR",
+          "bRequirePickaxeInStartingInventory": true,
+          "bForceDefaultPickaxe": true,
+          "bDisableFirstTimeEquipAnimations": true,
+          "DestructedBuildingInGridTimeout": "0.000000",
+          "bTeamFilterDestructedBuildingsInGrid": true,
+          "bOwnerFilterDestructedBuildingsInGrid": false,
+          "bEnableBuildingCreatedEvent": false,
+          "bVehiclesDestroyAllBuildingSMActorsOnContact": false,
+          "MaximumAspectRatio": "0.000000",
+          "bAutoAcquireSpawnChip": false,
+          "bAutoAcquireSpawnChipOnExpiration": false,
+          "bRebootCardAcquisitionAtSpawnMachinesEnabled": true,
+          "MinTimeBeforeRespawnCameraFade": "3.000000",
+          "bForceCameraFadeOnRespawn": true,
+          "bRespawnInAir": true,
+          "RespawnType": "None",
+          "bSkipWarmup": false,
+          "bSkipAircraft": false,
+          "bAllowWarmupPlayerStartInSetupPhase": true,
+          "WarmupStartRequiredPlayerPercent": "0.100000",
+          "WarmupEarlyRequiredPlayerPercent": "0.000000",
+          "WarmupCountdownDuration": "0.000000",
+          "WarmupEarlyCountdownDuration": "0.000000",
+          "AirCraftBehavior": "Default",
+          "bUseCustomAircraftPathSelection": false,
+          "bUseSameDirectionForOpposingAircraft": false,
+          "bAircraftDropOnlyWithinSafeZone": false,
+          "AircraftPathOffsetFromMapCenterMin": "0.000000",
+          "AircraftPathOffsetFromMapCenterMax": "0.000000",
+          "AircraftPathMidpointSelectionRadiusMin": "20000.000000",
+          "AircraftPathMidpointSelectionRadiusMax": "40000.000000",
+          "LastStepPushAircraftCenterLine_Magnitude": "0.000000",
+          "LastStepPushAircraftCenterLine_Direction": "0.000000",
+          "bDisableAudioShapes": false,
+          "NonRenderedCharacterAnimationScale": "1.000000",
+          "PlaylistMissionGen": "/BrotherBouquet/MissionGens/MissionGen_BrotherBouquetNoBuildSquad.MissionGen_BrotherBouquetNoBuildSquad_C",
+          "UIDisplaySubName": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "",
+            "NativeString": "",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "bForceLTMLoadingScreenBackground": false,
+          "bLimitedTimeMode": false,
+          "bDisable_ReportAPlayerReason_TeamingUpWithEnemies_WhileInGame": false,
+          "bDisplayScoreInHUD": false,
+          "bDisplayRespawnWidget": false,
+          "bDisableMatchStatsDisplay": false,
+          "bEnforceFullSquadInUI": false,
+          "bShowEliminationIndicatorForSelf": false,
+          "bShowEliminationIndicatorForSquadmates": true,
+          "bShowEliminationIndicatorForTeammates": true,
+          "bShowEliminationIndicatorForEnemies": false,
+          "bLeaderboardDisplaysIndividuals": true,
+          "bUsePointLeaderAsTeamLeaderInLeaderboard": true,
+          "TypeOfLeaderboard": "Score",
+          "ReplayChunkTimeSeconds": "0.000000",
+          "CustomGameChannel": "Squad",
+          "bForceEnableProximityVoiceChat": false,
+          "bEnableCustomProximityChatPriorityList": false,
+          "ProximityVoiceChatAttenuationSettings": "",
+          "ProximityChatPriorityListProvider": "",
+          "MapScaleOverride": "0.000000",
+          "ServerMaxTickRate": "UseDefault",
+          "bDrawCreativeDynamicIslands": false,
+          "bUseAsyncPhysics": true,
+          "bShouldServerReplicateInactivePlayerStates": true,
+          "bOverrideServerPerClientMaxAI": false,
+          "ServerPerClientMaxAI": "-1",
+          "ServerMaxInactivePlayers": "100",
+          "ServerInactivePlayerStateLifeSpan": "0.000000",
+          "SafeZoneStartUp": "UseDefaultGameBehavior",
+          "StormEffectDelay": "120.000000",
+          "bWarmUpInStorm": false,
+          "bDisplayFinalStormPosition": false,
+          "bDrawLineToStormCircleIfOutside": true,
+          "LastSafeZoneIndex": "-1",
+          "TouchInputSettingsOverride": "",
+          "bUseDefaultSupplyDrops": true,
+          "bPlaylistUsesCustomCharacterParts": false,
+          "NetActorDiscoveryBudgetInKBytesPerSec": "0",
+          "bEnableCreativeMode": false,
+          "bEnableSpawningStartup": true,
+          "bAllowTeamSwitching": false,
+          "bShowTeamSelectButton": false,
+          "bAllowLayoutRequirementsFeature": false,
+          "bUseCreativeStarterIsland": false,
+          "bForceCustomMinigame": false,
+          "bPreloadAthenaMapsForMatchmaking": true,
+          "bUsesAnimationSharing": false,
+          "bAllowBroadcasting": false,
+          "bAllowSpectateAPartyMember": true,
+          "bActivateCurie": true,
+          "CurieManagerConfigOverrides": [],
+          "PlaylistStatId": "-1",
+          "bEnableStatsV2Stats": true,
+          "WaitForServerInitializationTimeoutSecondsOverride": "-1.000000",
+          "FortReleaseVersion": {
+            "VersionName": "44.00"
+          },
+          "PlaylistId": "9",
+          "PlaylistName": "Playlist_BrotherBouquet_NoBuild_Squad",
+          "GameType": "ZeroBuild",
+          "MinPlayers": "20",
+          "MaxPlayers": "100",
+          "MaxPriority": "0.000000",
+          "bUnderfillMatchmaking": false,
+          "UnderfilledMaxPlayers": "0",
+          "bOverrideMaxPlayers": true,
+          "MaxHumanAndBotParticipants": "100",
+          "MaxTeamCount": "100",
+          "MaxTeamSize": "4",
+          "MaxSocialPartySize": "4",
+          "MaxSquadSize": "4",
+          "MaxSquads": "-1",
+          "EnforceSquadFill": true,
+          "bAllowSquadFillOption": true,
+          "bShouldFillWhenNoSquadFillOption": false,
+          "bAllowJoinInProgress": false,
+          "JoinInProgressMatchType": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "",
+            "NativeString": "",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "EndOfMatchXpFirstElim": "50",
+          "EndOfMatchXpMultiplier": "20",
+          "bEnableBackfillDuringWarmupPhase": false,
+          "TimeAfterWarmupToDisableBackfill": "5.000000",
+          "RichPresenceAssetName": "squads",
+          "bAllowKeepPlayingTogether": true,
+          "bAllowPartyRift": false,
+          "bAllowSquadSizeTracking": true,
+          "BuiltInGameFeaturePluginsToLoad": [],
+          "DefaultFirstTeam": "3",
+          "DefaultLastTeam": "102",
+          "GameplayTagContainer": {
+            "GameplayTags": [
+              {
+                "TagName": "Athena.Playlist.DefaultXP"
+              },
+              {
+                "TagName": "Athena.Playlist.Default"
+              },
+              {
+                "TagName": "Athena.Playlist.Core"
+              },
+              {
+                "TagName": "Athena.Playlist.Squad"
+              },
+              {
+                "TagName": "Athena.Plugin.GameMod.Gasket"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildingMaterials"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildBR.Squad"
+              },
+              {
+                "TagName": "Athena.Playlist.NoBuildBR.PluginLoot"
+              },
+              {
+                "TagName": "Plugin.Playlist.ZeroBuild"
+              },
+              {
+                "TagName": "Athena.Playlist.TrapsInNoBuild"
+              },
+              {
+                "TagName": "Athena.Playlist.BrotherBouquet"
+              },
+              {
+                "TagName": "Behavior.Playlist.FirstPersonCamera"
+              }
+            ]
+          },
+          "FriendlyFireType": "Off",
+          "bUseFriendlyFireAimAssist": false,
+          "LootLevel": "3",
+          "BuildingLevelOverride": "0",
+          "DBNOType": "On",
+          "SkippedGamePhaseNotification": [],
+          "ModifierList": [
+            "/BRPlaylists/Athena/Playlists/NoBuildBR/MaterialDropOnElim_NoBuild.MaterialDropOnElim_NoBuild",
+            "/Game/Athena/Playlists/ContextTutorial/ContextTutorial_AthenaContextTutorial.ContextTutorial_AthenaContextTutorial",
+            "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM.GameplayMod_Phoebe_DM",
+            "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
+            "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2"
+          ],
+          "bIgnoreWeatherEvents": false,
+          "bIsDefaultPlaylist": true,
+          "UIDisplayName": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "AE3FC37A43EC7ADD61CCB9894725FBE5",
+            "NativeString": "Zero Build - Squads",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "UIDescription": {
+            "Category": "Game",
+            "NativeCulture": "",
+            "Namespace": "",
+            "Key": "8D72B9094609F941D3817EA35DC59E81",
+            "NativeString": "Group up and outlast all of the other squads gunning for victory.",
+            "LocalizedStrings": [],
+            "bIsMinimalPatch": false
+          },
+          "LootTierData": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeLTD_NoBuildBR.AthenaCompositeLTD_NoBuildBR",
+          "LootPackages": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeLP_NoBuildBR.AthenaCompositeLP_NoBuildBR",
+          "GameData": "/BRPlaylists/Athena/Playlists/NoBuildBR/AthenaCompositeGameData_NoBuildBRSquad.AthenaCompositeGameData_NoBuildBRSquad",
+          "GarbageCollectionFrequency": "0.000000",
+          "ServerPerformanceEventFrequency": "0.000000",
+          "ServerMetricsEventFrequency": "60.000000",
+          "bUseLocalizationService": false,
+          "GameFeaturePluginURLsToLoad": []
+        },
+        "meta": {
+          "headRevision": 5,
+          "promotedAt": "2026-12-09T19:42:59.206Z",
+          "promotion": 629,
+          "revisedAt": "2026-12-09T19:30:29.522Z",
+          "revision": 4
         }
       },
       "Playlist_ShowdownTournament_FP_BrotherBouquetNoBuilSolo_NPM": {
@@ -33707,7 +34922,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM_Solo.GameplayMod_Phoebe_DM_Solo",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": false,
@@ -33739,11 +34955,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 4,
-          "promotedAt": "2026-12-07T19:36:54.254Z",
-          "promotion": 591,
-          "revisedAt": "2026-12-07T19:11:02.472Z",
-          "revision": 4
+          "headRevision": 5,
+          "promotedAt": "2026-12-09T16:56:42.112Z",
+          "promotion": 621,
+          "revisedAt": "2026-12-09T16:28:13.536Z",
+          "revision": 5
         }
       },
       "Playlist_ShowdownTournament_FP_BrotherBouquetSolo_NPM": {
@@ -36214,7 +37430,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM.GameplayMod_Phoebe_DM",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": true,
@@ -36246,11 +37463,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 6,
-          "promotedAt": "2026-12-07T19:36:55.342Z",
-          "promotion": 612,
-          "revisedAt": "2026-12-07T19:19:14.157Z",
-          "revision": 6
+          "headRevision": 7,
+          "promotedAt": "2026-12-09T16:56:43.118Z",
+          "promotion": 626,
+          "revisedAt": "2026-12-09T16:29:18.826Z",
+          "revision": 7
         }
       },
       "Playlist_Showdown_CTS_Squads": {
@@ -39419,7 +40636,8 @@
             "/Game/Athena/AI/Phoebe/GameplayMod_Phoebe_DM.GameplayMod_Phoebe_DM",
             "/Game/Athena/Playlists/Deimos/GameplayMod_DeimosAI.GameplayMod_DeimosAI",
             "/BRPlaylists/Athena/Playlists/NoBuildBR/NoBuildBRModifier_2.NoBuildBRModifier_2",
-            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default"
+            "/Game/Athena/Playlists/DefaultModifiers/TournamentStats_Default.TournamentStats_Default",
+            "/Game/Athena/Playlists/Showdown/Siphon/GameplayMod_Siphon.GameplayMod_Siphon"
           ],
           "bIgnoreWeatherEvents": false,
           "bIsDefaultPlaylist": true,
@@ -39451,11 +40669,11 @@
           "GameFeaturePluginURLsToLoad": []
         },
         "meta": {
-          "headRevision": 6,
-          "promotedAt": "2026-12-07T19:36:55.137Z",
-          "promotion": 608,
-          "revisedAt": "2026-12-07T19:17:59.411Z",
-          "revision": 6
+          "headRevision": 7,
+          "promotedAt": "2026-12-09T16:56:42.927Z",
+          "promotion": 625,
+          "revisedAt": "2026-12-09T16:29:05.992Z",
+          "revision": 7
         }
       },
       "Playlist_ShowdownTournament_RE_PunchBerryNoBuildDuo_RC": {
@@ -39802,7 +41020,7 @@
       }
     },
     "meta": {
-      "promotion": 617
+      "promotion": 629
     }
   }
 }
