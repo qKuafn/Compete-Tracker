@@ -1,0 +1,142 @@
+{
+  "EventName": "フォートナイト リロード チャンピオンシップ 予選1 ラストチャンス予選",
+  "eventId": "epicgames_S44_FNCSReloadQualifier1_LastChanceQual_ASIA",
+  "displayDataId": "s44_reload_championship_lcq",
+  "square_poster_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-solotexture-800x800-800x800-c6543aeea61d.jpg",
+  "tournament_view_background_image": "https://cdn2.unrealengine.com/fnce-44-10-reload-championship-competetab-grouptexture-1560x1024-1560x1024-23ff54717d31.jpg",
+  "loading_screen_image": "未設定",
+  "playlist_title_image": "https://cdn2.unrealengine.com/jp-fnce-44-10-reload-championship-qualifier1-discovertile-1920x1080-1920x1080-86d7b0637de8.jpg",
+  "metadata": {
+    "requireSystemFeatures": [
+      "SecureBoot",
+      "CryptoProcessor",
+      "IOMMU",
+      "AndroidSecureDevice",
+      "IOSMinimumOSVersion"
+    ],
+    "tournamentType": "FNCS",
+    "TeamLockType": "Week",
+    "webId": "S44_FNCSReloadQualifier1_LastChanceQual",
+    "minimumAccountLevel": 350,
+    "TrackedStats": [
+      "Headshots",
+      "DamageDealt",
+      "DamageReceived",
+      "GainedHealthTimes",
+      "GainedShieldTimes",
+      "Travel_Distance_Ground"
+    ],
+    "DisqualifyType": "Window",
+    "RegionLockType": "Season",
+    "AccountLockType": "Window"
+  },
+  "platforms": [
+    "XboxOneGDK",
+    "PS4",
+    "XCloud",
+    "Helios",
+    "Luna",
+    "IOS",
+    "XB1",
+    "XboxOne",
+    "XSX",
+    "Android",
+    "LunaMobile",
+    "Switch2",
+    "PS5",
+    "XCloudMobile",
+    "Mac",
+    "HeliosMobile",
+    "GFN",
+    "Switch",
+    "GFNMobile",
+    "Windows"
+  ],
+  "S44_FNCSReloadQualifier1_LCQRound1_ASIA": {
+    "beginTime_UNIX": 1800867600,
+    "beginTime_JST": "2027-01-25 18:00:00",
+    "endTime_UNIX": 1800876600,
+    "endTime_JST": "2027-01-25 20:30:00",
+    "playlistId": "Playlist_ShowdownTournament_RE_PunchBerryDuos_PBM",
+    "matchCap": 12,
+    "additionalRequirements": [
+      "eula:s44_fncsreload_rules",
+      "adps:g-a81a33a3b9a7",
+      "mfa"
+    ],
+    "requireAllTokens": [
+      "RegionLock_S44_FNCSReloadQualifier1_ASIA"
+    ],
+    "requireAllTokensCaller": [],
+    "requireAnyTokens": [],
+    "requireAnyTokensCaller": [],
+    "requireNoneTokensCaller": [
+      "S44_FNCSReloadQualifier1_Finalist_ASIA",
+      "S44_FNCSReloadQualifier1_LastChanceFinal_ASIA",
+      "EpicAccountPrizingRestriction_v2",
+      "Permanent_Tournament_Ban"
+    ],
+    "ScoringRules": {
+      "S44_FNCSReloadQualifier_Rounds_DefaultLeaderboardDef": {
+        "scoringRuleSetId": "S44_FNCSReloadQualifier_ScoringRules_Rounds",
+        "WindowLocation": "S44_FNCSReloadQualifier1_LCQRound1_ASIA",
+        "isMainWindowLeaderboard": true,
+        "useIndividualScores": false,
+        "onlyScoreTopN": -1,
+        "payouts": [
+          {
+            "scoreId": "",
+            "scoringType": "rank",
+            "threshold": 12,
+            "rewardType": "token",
+            "quantity": 1,
+            "value": "S44_FNCSReloadQualifier1_LastChanceFinal_ASIA"
+          }
+        ]
+      }
+    }
+  },
+  "S44_FNCSReloadQualifier1_LCQFinal_ASIA": {
+    "beginTime_UNIX": 1800954000,
+    "beginTime_JST": "2027-01-26 18:00:00",
+    "endTime_UNIX": 1800959400,
+    "endTime_JST": "2027-01-26 19:30:00",
+    "playlistId": "Playlist_ShowdownTournament_RE_PunchBerryDuos_PBM",
+    "matchCap": 4,
+    "additionalRequirements": [
+      "eula:s44_fncsreload_rules",
+      "adps:g-a81a33a3b9a7",
+      "mfa"
+    ],
+    "requireAllTokens": [
+      "S44_FNCSReloadQualifier1_LastChanceFinal_ASIA"
+    ],
+    "requireAllTokensCaller": [],
+    "requireAnyTokens": [],
+    "requireAnyTokensCaller": [],
+    "requireNoneTokensCaller": [
+      "S44_FNCSReloadQualifier1_Finalist_ASIA",
+      "EpicAccountPrizingRestriction_v2",
+      "Permanent_Tournament_Ban"
+    ],
+    "ScoringRules": {
+      "S44_FNCSReloadQualifier_LCQFinal_DefaultLeaderboardDef": {
+        "scoringRuleSetId": "S44_FNCSReloadQualifier_ScoringRules_LCQFinal",
+        "WindowLocation": "S44_FNCSReloadQualifier1_LCQFinal_ASIA",
+        "isMainWindowLeaderboard": true,
+        "useIndividualScores": false,
+        "onlyScoreTopN": -1,
+        "payouts": [
+          {
+            "scoreId": "",
+            "scoringType": "value",
+            "threshold": 1000,
+            "rewardType": "token",
+            "quantity": 1,
+            "value": "S44_FNCSReloadQualifier1_Finalist_ASIA"
+          }
+        ]
+      }
+    }
+  }
+}

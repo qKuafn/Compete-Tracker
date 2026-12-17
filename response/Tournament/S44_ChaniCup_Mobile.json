@@ -1,0 +1,80 @@
+{
+  "EventName": "チャニ モバイルカップ",
+  "eventId": "epicgames_S44_ChaniCup_Mobile_ASIA",
+  "displayDataId": "s44_chani_mobile",
+  "square_poster_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-solotexture-800x800-800x800-04ae6c21ad3a.jpg",
+  "tournament_view_background_image": "https://cdn2.unrealengine.com/fneco-44-10-seatbelt-chani-competetab-grouptexture-1560x1024-1560x1024-b97e018defa9.jpg",
+  "loading_screen_image": "未設定",
+  "playlist_title_image": "https://cdn2.unrealengine.com/jp-fneco-44-10-seatbelt-chani-competitivecup-mobile-discovertile-1920x1080-1920x1080-84151131ed42.jpg",
+  "metadata": {
+    "requireSystemFeatures": [
+      "AndroidSecureDevice",
+      "IOSMinimumOSVersion"
+    ],
+    "tournamentType": "ShopCup",
+    "webId": "S44_ChaniCup_Mobile",
+    "minimumAccountLevel": 15,
+    "AccountLockType": "Window"
+  },
+  "platforms": [
+    "Android",
+    "IOS"
+  ],
+  "S44_ChaniCup_Mobile_ASIA": {
+    "beginTime_UNIX": 1797580800,
+    "beginTime_JST": "2026-12-18 17:00:00",
+    "endTime_UNIX": 1797585300,
+    "endTime_JST": "2026-12-18 18:15:00",
+    "playlistId": "Playlist_ShowdownTournament_RE_JumpBearNoBuildSolo_PBM",
+    "matchCap": 10,
+    "additionalRequirements": [
+      "adps:g-a81a33a3b9a7",
+      "mfa",
+      "eula:s44_chani_rules",
+      "input-touch"
+    ],
+    "requireAllTokens": [],
+    "requireAllTokensCaller": [],
+    "requireAnyTokens": [],
+    "requireAnyTokensCaller": [],
+    "requireNoneTokensCaller": [
+      "EpicAccountPrizingRestriction_v2",
+      "Permanent_Tournament_Ban"
+    ],
+    "ScoringRules": {
+      "LeaderboardDef_S44_ChaniCup_Mobile": {
+        "scoringRuleSetId": "ScoringRules_S44_ChaniCup_Mobile",
+        "WindowLocation": "S44_ChaniCup_Mobile_ASIA",
+        "isMainWindowLeaderboard": true,
+        "useIndividualScores": true,
+        "onlyScoreTopN": -1,
+        "payouts": [
+          {
+            "scoreId": "",
+            "scoringType": "rank",
+            "threshold": 30,
+            "rewardType": "game",
+            "quantity": 1,
+            "value": "AthenaCharacter:character_stokecrepe"
+          },
+          {
+            "scoreId": "",
+            "scoringType": "rank",
+            "threshold": 30,
+            "rewardType": "game",
+            "quantity": 1,
+            "value": "AthenaPickaxe:pickaxe_stokecrepe"
+          },
+          {
+            "scoreId": "",
+            "scoringType": "value",
+            "threshold": 5,
+            "rewardType": "game",
+            "quantity": 1,
+            "value": "AthenaDance:spray_stokecrepe"
+          }
+        ]
+      }
+    }
+  }
+}
